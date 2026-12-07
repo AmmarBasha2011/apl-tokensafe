@@ -2,7 +2,7 @@
   "name": "tokensafe",
   "package": "tokensafe",
   "version": "1.0.0",
-  "title": "مكتبة tokensafe — مكتبة tokensafe للغة APL للغة APL",
+  "title": "مكتبة tokensafe للغة APL",
   "description": "مكتبة tokensafe للغة APL. كلمات عربية للغة APL تلف حزمة tokensafe.",
   "entry": "tokensafe_funcs.py",
   "license": "PSF-2.0",
