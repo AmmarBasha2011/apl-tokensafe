@@ -1,20 +1,20 @@
 {
-  "name": "tokensafe",
-  "package": "tokensafe",
-  "version": "1.0.0",
-  "title": "مكتبة tokensafe للغة APL",
-  "description": "مكتبة tokensafe للغة APL. كلمات عربية للغة APL تلف حزمة tokensafe.",
-  "entry": "tokensafe_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tokensafe"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tokensafe"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tokensafe"
+ "name": "tokensafe",
+ "package": "tokensafe",
+ "version": "1.0.0",
+ "title": "مكتبة tokensafe للغة APL",
+ "description": "تقليص ما يقرأه الوكيل من سياق بأسماء عربية: الأدوات والسياسات.",
+ "entry": "tokensafe_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tokensafe"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tokensafe"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tokensafe"
 }
